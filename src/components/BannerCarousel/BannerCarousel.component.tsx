@@ -15,7 +15,7 @@ const BannerCarousel = () => {
             setError(null);
             try {
                 const upcomingMovies = await movieService.getUpcomingMovies();
-                setResults(upcomingMovies.at(0) ? upcomingMovies.slice(0, 3) : []);
+                setResults(upcomingMovies);
             } catch (error) {
                 console.error('Error fetching upcoming movies:', error);
                 setError('Error fetching upcoming movies');

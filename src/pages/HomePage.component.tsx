@@ -58,9 +58,6 @@ function HomePage() {
     return (
         <Container maxW="container.xl" py={8}>
             <VStack gap={12} align="stretch">
-                <Heading as="h1" size="2xl" textAlign="center">
-                    React Movies
-                </Heading>
                 <>
                     <SearchBar query={query} onQueryChange={setQuery} />
 
